@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- CỰC KỲ QUAN TRỌNG: để tràn màn hình điện thoại -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Thiệp mời Kỷ yếu</title>
+</head>
+
+<body style="margin:0; padding:0; background:#fdecef;">
+
+
+    <!-- NHẠC NỀN (chỉ phát sau khi chạm do luật trình duyệt) -->
+    <audio id="nhac" loop>
+        <source src="tambietnhe.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- TRANG MỞ ĐẦU - CHẠM ĐỂ BẬT NHẠC -->
+    <div onclick="batNhac()"
+         style="
+         width:100vw;
+         height:100vh;
+         display:flex;
+         justify-content:center;
+         align-items:center;
+         background:#ffffff;
+         text-align:center;
+         font-size:20px;
+         ">
+        CHẠM ĐỂ MỞ THIỆP
+    </div>
+
+    <!-- NỘI DUNG THIỆP -->
+    <div id="noidung" style="display:none;">
+
+        <img src="anh1.jpg" style="width:100vw; display:block;">
+        <img src="anh2.jpg" style="width:100vw; display:block;">
+        <img src="anh3.jpg" style="width:100vw; display:block;">
+
+    </div>
+
+    <!-- SCRIPT BẬT NHẠC -->
+    <script>
+        function batNhac() {
+            document.getElementById("nhac").play();
+            document.querySelector("div").style.display = "none";
+            document.getElementById("noidung").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
